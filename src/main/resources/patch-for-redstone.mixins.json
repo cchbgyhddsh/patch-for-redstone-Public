@@ -1,0 +1,51 @@
+{
+	"required": true,
+	"package": "com.qiheliuyu.patchforredstone.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ExampleMixin",
+		"DoorBlockMixin",
+		"TrapdoorBlockMixin",
+		"LightningRodBlockMixin",
+		"BulbBlockMixin",
+		"GrateBlockMixin",
+		"ComparatorBlockMixin",
+		"RepeaterBlockMixin",
+		"AbstractRedstoneGateBlockMixin",
+		"AbstractChestBlockMixin",
+		"GeneralContainerMixin",
+		"DecoratedPotBlockMixin",
+		"AbstractFurnaceBlockMixin",
+		"BrewingStandBlockMixin",
+		"CrafterBlockMixin",
+		"EndPortalFrameBlockMixin",
+		"ItemFrameEntityMixin",
+		"BeehiveBlockMixin",
+		"ChiseledBookshelfBlockMixin",
+		"ShelfBlockMixin",
+		"ComparatorBlockMixin",
+		"SculkSensorBlockEntityMixin",
+		"SculkSensorVibrationCallbackMixin",
+		"SculkSensorBlockMixin",
+		"EnchantingTableBlockMixin",
+		"EnchantingTableBlockEntityMixin",
+		"DaylightDetectorBlockEntityMixin",
+		"DaylightDetectorBlockMixin",
+		"NoteBlockMixin",
+		"OtherBlocksComparatorMixin",
+		"OxidizableMixin",
+		"ThrownPotionEntityMixin",
+		"AreaEffectCloudEntityMixin",
+		"AbstractBlockMixin",
+		"WindChargeInteractionMixin",
+		"ResinClumpMixin",
+		"LivingEntityMixin",
+		"SculkShriekerBlockMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
